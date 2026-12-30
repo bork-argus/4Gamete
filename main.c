@@ -840,7 +840,7 @@ int main(int argc, char* argv[])
 		//----
 		double matching_percentage = (((double) uniques * 2) / (((double) file1.num_loci) * ((double) file1.num_loci - 1))) * 100;
 		fprintf(stderr, "Matching percentage: %.3f%%\n", matching_percentage);
-		fprintf(stderr, "Total possible pairs: %ld\n", (((double) file1.num_loci) * ((double) file1.num_loci - 1)));
+		fprintf(stderr, "Total possible pairs: %.2f\n", (((double) file1.num_loci) * ((double) file1.num_loci - 1)));
 	}
 
 	if (IS_INPUT_VALID(file2))
@@ -850,7 +850,7 @@ int main(int argc, char* argv[])
 		//----
 		double matching_percentage = (((double) uniques) / (((double) file1.num_loci) * ((double) file2.num_loci))) * 100;
 		fprintf(stderr, "Matching percentage: %.3f%%\n", matching_percentage);
-		fprintf(stderr, "Total possible pairs: %ld (%ld x %ld)\n", (((double) file1.num_loci) * ((double) file2.num_loci)), ((double) file1.num_loci), ((double) file2.num_loci));
+		fprintf(stderr, "Total possible pairs: %.2f (%.0f x %.0f)\n", (((double) file1.num_loci) * ((double) file2.num_loci)), ((double) file1.num_loci), ((double) file2.num_loci));
 	}
 
 
